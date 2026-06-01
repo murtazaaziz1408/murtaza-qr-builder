@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Security Meta Tags -->
+    <!-- Prevents the browser from interpreting files as a different MIME type to what is specified -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    
+    <!-- Enables XSS filtering built into most browsers -->
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    
+    <!-- Controls how much referrer information should be included with requests -->
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <!-- Content Security Policy to mitigate XSS and data injection attacks -->
+    <!-- Note: 'unsafe-inline' is required for Vite dev server and Tailwind CSS injection -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; frame-ancestors 'none';">
+    
+    <title>QR Code Generator</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
